@@ -1,0 +1,15 @@
+/* src/styles/Button.css */
+.btn-primary {
+  background-color: #0c1018;
+  color: #fff;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}

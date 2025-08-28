@@ -1,0 +1,45 @@
+
+/* src/styles/Hero.css */
+.hero {
+  position: relative;
+  background-image: url("./../assets/image 3.avif"); /* set background */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;           /* Full screen height */
+  display: flex;
+  align-items: center;         /* Center vertically */
+  justify-content: center;     /* Center horizontally */
+  text-align: center;
+  color: rgb(247, 247, 247);
+}
+
+
+.hero-content {
+  position: relative;
+  z-index: 2; /* Keep text above overlay */
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero-text h2 {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 15px;
+  margin-bottom: 20px;
+  font-family: 'Times New Roman', Times, serif;
+}
+.hero-text button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #030a16; /* Button color */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}

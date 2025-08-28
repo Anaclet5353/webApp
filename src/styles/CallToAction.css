@@ -1,0 +1,38 @@
+/* src/styles/CallToAction.css */
+
+.cta {
+  background: url("../assets/image 6.avif") center/cover no-repeat;
+  /* 👆 Replace with your actual image file */
+  
+  background-size: cover;
+  padding: 100px 20px;
+  text-align: center;
+  border-radius: 0px;
+  color: #fff; /* make text readable */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  
+
+}
+
+.cta h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.cta p {
+  font-size: 16px;
+  max-width: 600px;
+}
+
+.cta button {
+  margin-top: 20px;
+    padding: 12px 24px;
+    font-size: 16px;
+    background-color: white;
+    color: darkblue;
+    border-radius: 20px;
+}

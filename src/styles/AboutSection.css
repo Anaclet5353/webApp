@@ -1,0 +1,51 @@
+/* src/styles/AboutSection.css */
+.about {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+
+.label {
+  color: red;   /* dark blue */
+  font-weight: 600;
+}
+.about-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.about-item.reverse {
+  grid-template-columns: 1fr 1fr;
+  direction: rtl;
+}
+
+.about-item.reverse .about-text {
+  direction: ltr;
+}
+
+.about-text h3 {
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.about-text p {
+  font-size: 12px;
+  font-family: Arial sans-serif;
+  color: #555;
+  margin-bottom: 16px;
+
+}
+
+.about-item img {
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
